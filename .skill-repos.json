@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "在没有 LibreOffice / pandoc / antiword 的 Windows 环境下，用纯 Python 提取 Word 97-2003 二进制 .doc（OLE2 复合文档）的正文纯文本。含分片表（piece table）解析原理、压缩片/UTF-16 判别、控制字符清理与质量校验方法。当 Read 工具只能读出乱码或二进制时使用，也适用于批量处理一个文件夹里的多部老稿件。"
+}
